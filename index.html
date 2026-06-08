@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encarta Jurídica | Tránsito Ecuador</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Proyecto de estudio intensivo</p>
+      <h1>Encarta Jurídica de Tránsito Ecuador</h1>
+      <p class="subtitle">Multas · Puntos · Accidentes · Vehículos retenidos · Embriaguez</p>
+    </div>
+    <div class="badge">Abg. Gabriela Illescas</div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <input id="searchInput" type="search" placeholder="Buscar tema, caso o palabra clave..." />
+      <nav id="menu"></nav>
+      <button id="printBtn" class="print">Imprimir módulo</button>
+    </aside>
+
+    <section class="content">
+      <div id="home" class="panel active">
+        <h2>Panel principal</h2>
+        <p>Este proyecto funciona como una enciclopedia interactiva de estudio para atención jurídica en oficina. Selecciona un módulo del menú o usa el buscador.</p>
+        <div class="cards" id="homeCards"></div>
+        <div class="warning"><strong>Nota profesional:</strong> este material es guía de estudio. Antes de presentar escritos o patrocinar casos, verificar la norma vigente, ordenanzas locales y criterios de la autoridad competente.</div>
+      </div>
+      <div id="moduleView" class="panel"></div>
+    </section>
+  </main>
+
+  <footer>
+    Fuentes base sugeridas: LOTTTSV, Reglamento, COIP, ANT y normativa municipal aplicable.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
